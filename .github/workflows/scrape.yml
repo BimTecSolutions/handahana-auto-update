@@ -1,6 +1,9 @@
 name: Handahana — Incremental Update
 
 on:
+  schedule:
+    - cron: "2-57/5 * * * *"
+    
   workflow_dispatch: {}   # lets you trigger it manually from the Actions tab
 
 # Prevents two runs from overlapping if one run takes longer than 5 minutes
